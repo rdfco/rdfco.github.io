@@ -27,7 +27,7 @@ const extensionsByKind = {
   environment: new Set(['.exr']),
   font: new Set(['.woff2', '.otf']),
   audio: new Set(['.mp3']),
-  image: new Set(['.png', '.svg', '.webp']),
+  image: new Set(['.jpg', '.png', '.svg', '.webp']),
 }
 const placements = new Set(['pinned', 'movable'])
 
